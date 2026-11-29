@@ -166,7 +166,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Samir-AlBulushi&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" height="170" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=Samir-AlBulushi&hide_border=true&background=0d1117&stroke=30363d&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E&sideLabels=c9d1d9&dates=8b949e" height="170" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Samir-AlBulushi&hide_border=true&background=0d1117&stroke=30363d&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E&currStreakNum=F75C7E&sideNums=F75C7E&sideLabels=c9d1d9&dates=8b949e" height="170" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -180,7 +180,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
   </picture>
 </p>
 
