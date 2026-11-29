@@ -5,14 +5,14 @@
 
 <!-- ╔═══════════════════════════ TYPING ═══════════════════════════╗ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=700&color=F75C7E&center=true&vCenter=true&width=780&lines=Hi+%F0%9F%91%8B+I'm+Samir;Full+Stack+Developer+%F0%9F%92%BB;Lifelong+Learner+%F0%9F%93%96;Turning+coffee+into+commits+%E2%98%95" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=700&color=F75C7E&center=true&vCenter=true&width=780&lines=Hi+%F0%9F%91%8B+I'm+Samir;Full+Stack+Developer+%F0%9F%92%BB;Lifelong+Learner+%F0%9F%93%96;Turning+coffee+into+commits+%E2%98%95" alt="Hi, I'm Samir — Full Stack Developer" />
 </p>
 
 <!-- ╔═══════════════════════════ ID CARD ═══════════════════════════╗ -->
 <table align="center">
 <tr>
 <td width="175" align="center">
-  <img src="https://github.com/Samir-AlBulushi.png" width="135" /><br/>
+  <img src="https://github.com/Samir-AlBulushi.png" width="135" alt="Samir's avatar" /><br/>
   <sub><b>@Samir-AlBulushi</b></sub>
 </td>
 <td>
@@ -22,13 +22,13 @@
 
 `Web Applications` · `Mobile Apps` · `REST APIs` · `Databases` · `Clean UI`
 
-<img src="https://img.shields.io/badge/Based%20in-Oman%20%F0%9F%87%B4%F0%9F%87%B2-F75C7E?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Based%20in-Oman%20%F0%9F%87%B4%F0%9F%87%B2-F75C7E?style=flat-square&labelColor=0d1117" alt="Based in Oman" />
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
 
 ## `$ whoami`
 
@@ -53,32 +53,32 @@
 | 📚 **Learning** | Data Structures & Algorithms · System Design |
 | 🧪 **Exploring** | Docker · CI/CD · cloud deployment |
 | 💬 **Ask me about** | React · React Native · Node · MongoDB · C# · Java |
-| ⚡ **Fun fact** | My best commits happen after midnight |
+| ⚡ **Fun fact** | I debug faster at 2AM than at 2PM |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
 
 ## `$ ls ./stack`
 
 <table align="center">
   <tr>
     <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Bootstrap" /></td>
   </tr>
   <tr>
     <td align="center"><b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,flutter,dart,androidstudio&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,flutter,dart,androidstudio&theme=dark" alt="React Native, Flutter, Dart, Android Studio" /></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,java,py&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,java,py&theme=dark" alt="Node.js, Express, C#, .NET, Java, Python" /></td>
   </tr>
   <tr>
     <td align="center"><b>Database</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,supabase&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,supabase&theme=dark" alt="MongoDB, MySQL, Firebase, Supabase" /></td>
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,figma,vercel&theme=dark" alt="Git, GitHub, Docker, VS Code, Postman, Figma, Vercel" /></td>
   </tr>
 </table>
 
@@ -115,15 +115,18 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Databases & Tools**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -146,73 +149,75 @@
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" />
-
-## `$ git log --stat`
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=N6q&hide_border=true&background=0d1117&stroke=30363d&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E&sideLabels=c9d1d9&dates=8b949e" height="200" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" />
-
-## `$ ./trophies --show`
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=N6q&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
-</p>
-
-## `$ watch snake`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/N6q/N6q/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
-
-<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/rainbow%20line.gif" width="100%" />
-<!-- ═══════════════════════════════════════════════════════════════════════
-  PARKED - these depend on public services that are PAUSED right now:
-    * github-readme-stats.vercel.app          -> 503 DEPLOYMENT_PAUSED
-    * github-readme-activity-graph.vercel.app -> Deployment Paused
-    * github-profile-trophy.vercel.app        -> Deployment Paused
-    * the snake needs .github/workflows/snake.yml to run once
-  They show as broken images until the owners resume them, or until you
-  deploy your own copies. Uncomment to bring them back.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
 
 ## `$ cd ./projects`
 
 <p align="center">
-  <a href="https://github.com/N6q/REPO_ONE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=N6q&repo=REPO_ONE&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" width="48%" /></a>
-  <a href="https://github.com/N6q/REPO_TWO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=N6q&repo=REPO_TWO&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" width="48%" /></a>
+  <a href="https://github.com/Samir-AlBulushi/EventManagementAPI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Samir-AlBulushi&repo=EventManagementAPI&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" width="48%" alt="EventManagementAPI" /></a>
+  <a href="https://github.com/Samir-AlBulushi/Docker-Comprehensive"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Samir-AlBulushi&repo=Docker-Comprehensive&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" width="48%" alt="Docker-Comprehensive" /></a>
+  <a href="https://github.com/Samir-AlBulushi/SilafHotelManagementSystem"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Samir-AlBulushi&repo=SilafHotelManagementSystem&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" width="48%" alt="SilafHotelManagementSystem" /></a>
+  <a href="https://github.com/Samir-AlBulushi/MiniBankSystemOOP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Samir-AlBulushi&repo=MiniBankSystemOOP&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" width="48%" alt="MiniBankSystemOOP" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
 
-## `$ git log &#45;&#45;stat`
+## `$ git log --stat`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=N6q&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=N6q&hide_border=true&background=0d1117&stroke=30363d&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E&sideLabels=c9d1d9&dates=8b949e" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Samir-AlBulushi&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=F75C7E&icon_color=F75C7E&text_color=c9d1d9" height="170" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=Samir-AlBulushi&hide_border=true&background=0d1117&stroke=30363d&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E&sideLabels=c9d1d9&dates=8b949e" height="170" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=N6q&layout=compact&hide_border=true&bg_color=0d1117&title_color=F75C7E&text_color=c9d1d9&langs_count=8" height="175" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=N6q&theme=react-dark&bg_color=0d1117&color=c9d1d9&line=F75C7E&point=ffffff&hide_border=true&area=true&custom_title=Contribution%20Graph" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samir-AlBulushi&layout=compact&hide_border=true&bg_color=0d1117&title_color=F75C7E&text_color=c9d1d9&langs_count=8" height="175" alt="Top languages" />
 </p>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
+
+## `$ watch snake`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+  </picture>
+</p>
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+  PARKED - these services return 402 (deployment paused) as of Nov 2026:
+    * github-profile-trophy.vercel.app
+    * github-readme-activity-graph.vercel.app
+  Uncomment once they're back, or deploy your own copy on Vercel.
+
+## `$ ./trophies &#45;&#45;show`
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Samir-AlBulushi&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Samir-AlBulushi&theme=react-dark&bg_color=0d1117&color=c9d1d9&line=F75C7E&point=ffffff&hide_border=true&area=true&custom_title=Contribution%20Graph" height="175" />
+</p>
 
 =================================================================== -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
 
 ## `$ echo $CONTACT`
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-F75C7E?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://github.com/Samir-AlBulushi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <!-- Fill these in, then uncomment:
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-F75C7E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  -->
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&text=thanks%20for%20scrolling&fontSize=20&fontColor=F75C7E&fontAlignY=72" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&text=thanks%20for%20scrolling&fontSize=20&fontColor=F75C7E&fontAlignY=72" width="100%" alt="thanks for scrolling" />
 </p>
