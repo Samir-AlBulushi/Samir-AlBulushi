@@ -178,11 +178,7 @@
 ## `$ watch snake`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/snake-dark.svg?v=2" width="100%" alt="Snake eating my contribution graph" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════════════
