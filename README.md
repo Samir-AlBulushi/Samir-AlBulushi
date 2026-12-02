@@ -133,22 +133,6 @@
 
 </details>
 
-<details>
-<summary><b>🎯 &nbsp;FILE 02 — 2026 roadmap</b></summary>
-
-<br/>
-
-- [x] Ship a full-stack project end to end
-- [x] Get comfortable with REST API design
-- [x] Build a mobile app with React Native
-- [ ] Solve 200 DSA problems
-- [ ] Publish an app to the stores
-- [ ] Contribute to an open source project
-- [ ] Get comfortable with Docker & CI/CD
-- [ ] Publish a portfolio site
-
-</details>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
 
 ## `$ cd ./projects`
@@ -178,7 +162,7 @@
 ## `$ watch snake`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/snake-dark.svg?v=2" width="100%" alt="Snake eating my contribution graph" />
+  <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════════════
