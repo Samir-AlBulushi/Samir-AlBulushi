@@ -39,7 +39,7 @@
   "location": "Oman 🇴🇲",
   "currently_building": ["full-stack web apps", "mobile apps", "cleaner APIs"],
   "learning": ["Data Structures & Algorithms", "System Design"],
-  "ask_me_about": ["React", "React Native", "Node.js", "MongoDB", "C#", "Java"],
+  "ask_me_about": ["React", "React Native", "Node.js", "C#", "Java"],
   "fun_fact": "I debug faster at 2AM than at 2PM",
   "open_to": "collaboration, freelance & open source"
 }
@@ -52,7 +52,7 @@
 | 🔨 **Building** | Full-stack web & mobile projects, end to end |
 | 📚 **Learning** | Data Structures & Algorithms · System Design |
 | 🧪 **Exploring** | Docker · CI/CD · cloud deployment |
-| 💬 **Ask me about** | React · React Native · Node · MongoDB · C# · Java |
+| 💬 **Ask me about** | React · React Native · Node · C# · Java |
 | ⚡ **Fun fact** | I debug faster at 2AM than at 2PM |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F75C7E,50:302b63,100:0f0c29&height=4&section=header" width="100%" alt="" />
@@ -74,7 +74,7 @@
   </tr>
   <tr>
     <td align="center"><b>Database</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,supabase&theme=dark" alt="MongoDB, MySQL, Firebase, Supabase" /></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,firebase,supabase&theme=dark" alt="MySQL, Firebase, Supabase" /></td>
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
@@ -121,7 +121,7 @@
 
 **Databases & Tools**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
@@ -162,7 +162,7 @@
 ## `$ watch snake`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/Samir-AlBulushi/Samir-AlBulushi/output/snake-dark.svg?v=2" width="100%" alt="Snake eating my contribution graph" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════════════
